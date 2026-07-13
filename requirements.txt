@@ -1,0 +1,9 @@
+# Dependencias del proyecto (Voz del cliente - PLN)
+numpy
+pandas
+scikit-learn
+nltk
+Unidecode
+tensorflow
+gradio
+matplotlib

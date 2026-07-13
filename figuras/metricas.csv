@@ -1,0 +1,5 @@
+corpus,modelo,exactitud,precision,recall,f1
+Sintetico,Naive Bayes,0.8733,0.8665,0.8616,0.8624
+Sintetico,LSTM,0.96,0.9615,0.9541,0.9568
+Real,Naive Bayes,0.6752,0.5344,0.5633,0.5031
+Real,LSTM,0.592,0.5429,0.5413,0.5419

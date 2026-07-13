@@ -1,0 +1,21 @@
+# Datos reales descargados en tiempo de ejecucion (no se versionan por licencia y tamano)
+data/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Material de contexto de clase (no forma parte de la entrega de codigo)
+Contexto/
+
+# Locks de Office y config local
+~$*
+.claude/
